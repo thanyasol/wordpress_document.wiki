@@ -12,6 +12,7 @@
 **Can follow step**<p>
 * https://www.siteground.com/tutorials/wordpress/wordpress_create_theme.htm
 * http://line25.com/tutorials/how-to-create-your-own-custom-wordpress-theme
+* http://codex.wordpress.org/Theme_Development
 
 **Other**<p>
 * http://tutvid.com/inspiration/20-tutorials-create-wordpress-theme/
